@@ -1,11 +1,15 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#user-content-ru)
+[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/hollow-knight-silksong/)
 
 # Hollow Knight: Silksong - Weaver's Tablet Mod Menu v1.0 [EN / RU], Cheat Engine Table (.CT) & Act 1 Starter Save
 
 **Weaver's Tablet** (`winhttp.dll` + `SilksongCodex.dll`), bilingual **Cheat Engine Table (+18)**, and a **Clean Act 1 Starter Save** verified on Steam build `22479045` (`v1.0.30000`, Unity 6 Mono). Open the overlay with `F1`, `F2`, or gamepad `L3 + R3`, switch `EN / RU` on the fly, use `80%` Steam Deck scaling, and press `Alt+0` to roll back all active toggles. All packages and updates are open to everyone; support on [Boosty](https://boosty.to/cd_tixo) is voluntary.
 
-Downloads in [GitHub Releases](https://github.com/neoru-droid/hollow-knight-silksong-mod-ru/releases/latest):
+**[Video demo, screenshots & download on the Showcase](https://neoru-droid.github.io/en/games/hollow-knight-silksong/)**
+
+Mirror: [GitHub Releases](https://github.com/neoru-droid/hollow-knight-silksong-mod-ru/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/4be8359b-9fcb-4543-857b-d613a5b1bc82)
+
+Included packages:
 - **Mod Menu (`HollowKnightSilksong-WeaverTablet-v1.0.zip`)**: bilingual `EN / RU` overlay with `80%` Steam Deck / `100%` / `125%` scaling.
 - **Cheat Engine Table (`HollowKnightSilksong-CheatTable-v1.0.zip`, `HollowKnightSilksong_EN_v1.0.CT`, `HollowKnightSilksong_RU_v1.0.CT`)**: +18 dynamic Unity Mono scripts for Cheat Engine `7.5+`.
 - **Starter Save (`HollowKnightSilksong-StarterSave-Act1-v1.0.zip`)**: untouched Act 1 opening in Slot 1 (`user1.dat`) with `50,000` Rosaries, `5,000` Shell Shards, `7` Health Masks, and a `12`-segment Silk Spool.
@@ -71,7 +75,6 @@ Open `HollowKnightSilksong_EN_v1.0.CT` in Cheat Engine `7.5+`, attach to `Hollow
 
 - [GitHub Releases](https://github.com/neoru-droid/hollow-knight-silksong-mod-ru/releases/latest)
 - [Game page with live demo video and screenshots](https://neoru-droid.github.io/en/games/hollow-knight-silksong/)
-- [Telegram @neoru_droid (updates and patch fixes)](https://t.me/neoru_droid)
 - [Boosty (voluntary support)](https://boosty.to/cd_tixo)
 
 Author: **neoru-droid**
@@ -85,7 +88,9 @@ Author: **neoru-droid**
 
 Сделал для **Hollow Knight: Silksong** окно **«Скрижаль Ткача»** (`winhttp.dll` + `SilksongCodex.dll`), двуязычную таблицу **Cheat Engine (+18)** и **чистое стартовое сохранение Акта 1** (проверено на актуальном билде Steam `22479045`, `v1.0.30000`). Окно открывается по `F1`, `F2` или `L3 + R3` на геймпаде, язык переключается на лету (`RU / EN`), есть масштаб `80%` для Steam Deck и мгновенный откат `Alt+0`. Все файлы открыты сразу для всех, поддержка на [Boosty](https://boosty.to/cd_tixo) добровольная.
 
-Все файлы лежат в [GitHub Releases](https://github.com/neoru-droid/hollow-knight-silksong-mod-ru/releases/latest).
+**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.github.io/games/hollow-knight-silksong/)**
+
+Зеркало: [GitHub Releases](https://github.com/neoru-droid/hollow-knight-silksong-mod-ru/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/4be8359b-9fcb-4543-857b-d613a5b1bc82) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
 ![Обложка Hollow Knight: Silksong Скрижаль Ткача](media/cover_wide.png)
 
