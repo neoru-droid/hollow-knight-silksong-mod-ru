@@ -1,5 +1,5 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#ru)
+[Русский ↓](#user-content-ru)
 
 # Hollow Knight: Silksong - Weaver's Tablet Mod Menu v1.0 [EN / RU], Cheat Engine Table (.CT) & Act 1 Starter Save
 
@@ -79,7 +79,7 @@ Author: **neoru-droid**
 
 ---
 
-<a id="ru"></a>
+<a id="user-content-ru"></a>
 
 # Hollow Knight: Silksong - Мод-меню «Скрижаль Ткача» v1.0 [EN / RU], таблица .CT и стартовое сохранение
 
