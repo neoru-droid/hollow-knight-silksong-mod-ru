@@ -1,6 +1,6 @@
 # Hollow Knight: Silksong - Weaver's Tablet Mod Menu, .CT Table & Act 1 Starter Save [EN / RU]
 
-**Weaver's Tablet** (`v1.0`), bilingual **Cheat Engine Table (+18)**, and a **Clean Act 1 Rich Starter Save** for **Hollow Knight: Silksong** (`v1.0.30000`, Steam `buildid 22479045`).
+**Weaver's Tablet** (`v1.0.1`, compatible with BepInEx), bilingual **Cheat Engine Table (+18)**, and a **Clean Act 1 Rich Starter Save** for **Hollow Knight: Silksong** (`v1.0.30000`, Steam `buildid 22479045`).
 
 Русская версия: [README.md](README.md) · Game page: [neoru-droid.github.io/en/games/hollow-knight-silksong/](https://neoru-droid.github.io/en/games/hollow-knight-silksong/)
 
@@ -25,14 +25,15 @@ Untouched Act 1 opening (Moss Grotto / Bone Bottom) with zero bosses defeated an
 
 **Windows:**
 1. Close Hollow Knight: Silksong.
-2. Extract `winhttp.dll` and the `SilksongCodex` folder from `HollowKnightSilksong-WeaverTablet-v1.0.zip` next to `Hollow Knight Silksong.exe`.
-3. Launch the game and press `F1` or `F2` (`L3 + R3` on gamepad).
+2. If updating from `v1.0` without BepInEx, remove the old `winhttp.dll` (if you use BepInEx, keep its `winhttp.dll`).
+3. Extract `version.dll` and the `SilksongCodex` folder from `HollowKnightSilksong-WeaverTablet-v1.0.1.zip` next to `Hollow Knight Silksong.exe`.
+4. Launch the game and press `F1` or `F2` (`L3 + R3` on gamepad).
 
 **Steam Deck / Linux:**
-1. Run `sh install-steamdeck.sh` from the extracted archive.
-2. Add Steam launch option: `WINEDLLOVERRIDES="winhttp=n,b" %command%`.
+1. Run `sh install-steamdeck.sh` from the extracted archive (preserves BepInEx `winhttp.dll`).
+2. Add Steam launch option: `WINEDLLOVERRIDES="version=n,b" %command%` (with BepInEx: `WINEDLLOVERRIDES="winhttp,version=n,b" %command%`).
 
-**Uninstall:** remove `winhttp.dll` and the `SilksongCodex` folder from the game directory.
+**Uninstall:** remove `version.dll` and the `SilksongCodex` folder from the game directory.
 
 ## Starter Save Install
 1. Close the game and temporarily pause Steam Cloud for Hollow Knight: Silksong.

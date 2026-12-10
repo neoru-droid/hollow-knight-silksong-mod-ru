@@ -1,16 +1,16 @@
 <!-- NEORU_EN_START -->
 [Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/hollow-knight-silksong/)
 
-# Hollow Knight: Silksong - Weaver's Tablet Mod Menu v1.0 [EN / RU], Cheat Engine Table (.CT) & Act 1 Starter Save
+# Hollow Knight: Silksong - Weaver's Tablet Mod Menu v1.0.1 [EN / RU], Cheat Engine Table (.CT) & Act 1 Starter Save
 
-**Weaver's Tablet** (`winhttp.dll` + `SilksongCodex.dll`), bilingual **Cheat Engine Table (+18)**, and a **Clean Act 1 Starter Save** verified on Steam build `22479045` (`v1.0.30000`, Unity 6 Mono). Open the overlay with `F1`, `F2`, or gamepad `L3 + R3`, switch `EN / RU` on the fly, use `80%` Steam Deck scaling, and press `Alt+0` to roll back all active toggles. All packages and updates are open to everyone; support on [Boosty](https://boosty.to/cd_tixo) is voluntary.
+**Weaver's Tablet** (`v1.0.1`, compatible with BepInEx), bilingual **Cheat Engine Table (+18)**, and a **Clean Act 1 Starter Save** verified on Steam build `22479045` (`v1.0.30000`, Unity 6 Mono). Open the overlay with `F1`, `F2`, or gamepad `L3 + R3`, switch `EN / RU` on the fly, use `80%` Steam Deck scaling, and press `Alt+0` to roll back all active toggles. All packages and updates are open to everyone; support on [Boosty](https://boosty.to/cd_tixo) is voluntary.
 
 **[Video demo, screenshots & download on the Showcase](https://neoru-droid.github.io/en/games/hollow-knight-silksong/)**
 
 Mirror: [GitHub Releases](https://github.com/neoru-droid/hollow-knight-silksong-mod-ru/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/4be8359b-9fcb-4543-857b-d613a5b1bc82)
 
 Included packages:
-- **Mod Menu (`HollowKnightSilksong-WeaverTablet-v1.0.zip`)**: bilingual `EN / RU` overlay with `80%` Steam Deck / `100%` / `125%` scaling.
+- **Mod Menu (`HollowKnightSilksong-WeaverTablet-v1.0.1.zip`)**: bilingual `EN / RU` overlay with `80%` Steam Deck / `100%` / `125%` scaling and a BepInEx-compatible loader.
 - **Cheat Engine Table (`HollowKnightSilksong-CheatTable-v1.0.zip`, `HollowKnightSilksong_EN_v1.0.CT`, `HollowKnightSilksong_RU_v1.0.CT`)**: +18 dynamic Unity Mono scripts for Cheat Engine `7.5+`.
 - **Starter Save (`HollowKnightSilksong-StarterSave-Act1-v1.0.zip`)**: untouched Act 1 opening in Slot 1 (`user1.dat`) with `50,000` Rosaries, `5,000` Shell Shards, `7` Health Masks, and a `12`-segment Silk Spool.
 
@@ -40,15 +40,20 @@ Included packages:
 
 ### Mod Menu (Windows)
 1. Close Hollow Knight: Silksong.
-2. Download `HollowKnightSilksong-WeaverTablet-v1.0.zip` from [GitHub Releases](https://github.com/neoru-droid/hollow-knight-silksong-mod-ru/releases/latest).
-3. Extract `winhttp.dll` and the `SilksongCodex` folder next to `Hollow Knight Silksong.exe`.
-4. Launch the game and press `F1` or `F2` (`L3 + R3` on gamepad). To uninstall, remove `winhttp.dll` and `SilksongCodex`.
+2. Download `HollowKnightSilksong-WeaverTablet-v1.0.1.zip` from [GitHub Releases](https://github.com/neoru-droid/hollow-knight-silksong-mod-ru/releases/latest).
+3. If updating from `v1.0` without BepInEx, remove the old `winhttp.dll` (if you use BepInEx, keep its `winhttp.dll` untouched).
+4. Extract `version.dll` and the `SilksongCodex` folder next to `Hollow Knight Silksong.exe`.
+5. Launch the game and press `F1` or `F2` (`L3 + R3` on gamepad). To uninstall, remove `version.dll` and `SilksongCodex`.
 
 ### Mod Menu (Steam Deck / Linux)
-1. Unpack the archive and run `sh install-steamdeck.sh`.
+1. Unpack the archive and run `sh install-steamdeck.sh` (automatically removes old v1.0 `winhttp.dll` while preserving BepInEx).
 2. Add to Steam Launch Options:
    ```text
-   WINEDLLOVERRIDES="winhttp=n,b" %command%
+   WINEDLLOVERRIDES="version=n,b" %command%
+   ```
+   With BepInEx installed, use:
+   ```text
+   WINEDLLOVERRIDES="winhttp,version=n,b" %command%
    ```
 
 ### Cheat Engine Table (.CT)
@@ -63,9 +68,9 @@ Open `HollowKnightSilksong_EN_v1.0.CT` in Cheat Engine `7.5+`, attach to `Hollow
 
 | File | Result | SHA-256 | Report |
 | :--- | :---: | :--- | :--- |
-| `HollowKnightSilksong-WeaverTablet-v1.0.zip` | 0 / 66 | `49fdd14f89a02a47189f6f48beb1a5290de1a48cee35d3b58757e1c85f53024f` | [Open](https://www.virustotal.com/gui/file/49fdd14f89a02a47189f6f48beb1a5290de1a48cee35d3b58757e1c85f53024f) |
-| `SilksongCodex.dll` (inside ZIP) | 0 / 68 | `54f320dc757778b9942d30f70174c68156e52d0654428554e9f040119fd49427` | [Open](https://www.virustotal.com/gui/file/54f320dc757778b9942d30f70174c68156e52d0654428554e9f040119fd49427) |
-| `winhttp.dll` (inside ZIP) | 0 / 68 | `89c2531d1552013101a9375e4629a409a8adaa5bf148259b921ed5d337fdde54` | [Open](https://www.virustotal.com/gui/file/89c2531d1552013101a9375e4629a409a8adaa5bf148259b921ed5d337fdde54) |
+| `HollowKnightSilksong-WeaverTablet-v1.0.1.zip` | 0 / 59 | `5a3cd87e9841482d1b5664b50b8d5c12f3502d82bc9bfb27af6449fd7bced2cc` | [Open](https://www.virustotal.com/gui/file/5a3cd87e9841482d1b5664b50b8d5c12f3502d82bc9bfb27af6449fd7bced2cc) |
+| `SilksongCodex.dll` (inside ZIP) | 0 / 70 | `06b2649a2651efbf899605839c34a928ae39072952606418c8d480266d63a38a` | [Open](https://www.virustotal.com/gui/file/06b2649a2651efbf899605839c34a928ae39072952606418c8d480266d63a38a) |
+| `version.dll` (inside ZIP) | 0 / 70 | `39a599e9b7294d65723981620d93b40d57b0cac139e06ea4d6a2f9a6f1dc4a22` | [Open](https://www.virustotal.com/gui/file/39a599e9b7294d65723981620d93b40d57b0cac139e06ea4d6a2f9a6f1dc4a22) |
 | `HollowKnightSilksong-CheatTable-v1.0.zip` | 0 / 63 | `339388fbee4fa36993349f55acca031b7e1e5d1ba9cc2031f8afb06e3641012c` | [Open](https://www.virustotal.com/gui/file/339388fbee4fa36993349f55acca031b7e1e5d1ba9cc2031f8afb06e3641012c) |
 | `HollowKnightSilksong_EN_v1.0.CT` | 0 / 61 | `2078be366144511225e95a87e4a3c2fbc8ecef7c6af4c3dc0629f1b663648e18` | [Open](https://www.virustotal.com/gui/file/2078be366144511225e95a87e4a3c2fbc8ecef7c6af4c3dc0629f1b663648e18) |
 | `HollowKnightSilksong_RU_v1.0.CT` | 0 / 61 | `f217987c01ac23f74adfa59ced0bda4b0bfa2a99741377b90c580d427fd3b2d0` | [Open](https://www.virustotal.com/gui/file/f217987c01ac23f74adfa59ced0bda4b0bfa2a99741377b90c580d427fd3b2d0) |
@@ -84,9 +89,9 @@ Author: **neoru-droid**
 
 <a id="user-content-ru"></a>
 
-# Hollow Knight: Silksong - Мод-меню «Скрижаль Ткача» v1.0 [EN / RU], таблица .CT и стартовое сохранение
+# Hollow Knight: Silksong - Мод-меню «Скрижаль Ткача» v1.0.1 [EN / RU], таблица .CT и стартовое сохранение
 
-Сделал для **Hollow Knight: Silksong** окно **«Скрижаль Ткача»** (`winhttp.dll` + `SilksongCodex.dll`), двуязычную таблицу **Cheat Engine (+18)** и **чистое стартовое сохранение Акта 1** (проверено на актуальном билде Steam `22479045`, `v1.0.30000`). Окно открывается по `F1`, `F2` или `L3 + R3` на геймпаде, язык переключается на лету (`RU / EN`), есть масштаб `80%` для Steam Deck и мгновенный откат `Alt+0`. Все файлы открыты сразу для всех, поддержка на [Boosty](https://boosty.to/cd_tixo) добровольная.
+Сделал для **Hollow Knight: Silksong** окно **«Скрижаль Ткача»** (`v1.0.1`, совместимо с BepInEx), двуязычную таблицу **Cheat Engine (+18)** и **чистое стартовое сохранение Акта 1** (проверено на актуальном билде Steam `22479045`, `v1.0.30000`). Окно открывается по `F1`, `F2` или `L3 + R3` на геймпаде, язык переключается на лету (`RU / EN`), есть масштаб `80%` для Steam Deck и мгновенный откат `Alt+0`. Все файлы открыты сразу для всех, поддержка на [Boosty](https://boosty.to/cd_tixo) добровольная.
 
 **[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.github.io/games/hollow-knight-silksong/)**
 
@@ -122,15 +127,20 @@ Author: **neoru-droid**
 
 ### Мод-меню (Windows)
 1. Закрой Hollow Knight: Silksong.
-2. Скачай `HollowKnightSilksong-WeaverTablet-v1.0.zip` из [GitHub Releases](https://github.com/neoru-droid/hollow-knight-silksong-mod-ru/releases/latest).
-3. Распакуй `winhttp.dll` и папку `SilksongCodex` рядом с `Hollow Knight Silksong.exe`.
-4. Запусти игру и нажми `F1` или `F2` (`L3 + R3` на геймпаде). Для удаления просто убери `winhttp.dll` и папку `SilksongCodex`.
+2. Скачай `HollowKnightSilksong-WeaverTablet-v1.0.1.zip` из [GitHub Releases](https://github.com/neoru-droid/hollow-knight-silksong-mod-ru/releases/latest).
+3. Если обновляешься с `v1.0` без BepInEx, удали старый `winhttp.dll` (если стоит BepInEx, его `winhttp.dll` оставь на месте).
+4. Распакуй `version.dll` и папку `SilksongCodex` рядом с `Hollow Knight Silksong.exe`.
+5. Запусти игру и нажми `F1` или `F2` (`L3 + R3` на геймпаде). Для удаления просто убери `version.dll` и папку `SilksongCodex`.
 
 ### Мод-меню (Steam Deck / Linux)
-1. Распакуй архив и запусти `sh install-steamdeck.sh`.
+1. Распакуй архив и запусти `sh install-steamdeck.sh` (скрипт сам уберёт старый `winhttp.dll` от v1.0 и не тронет BepInEx).
 2. Добавь в параметры запуска Steam:
    ```text
-   WINEDLLOVERRIDES="winhttp=n,b" %command%
+   WINEDLLOVERRIDES="version=n,b" %command%
+   ```
+   Если используешь вместе с BepInEx:
+   ```text
+   WINEDLLOVERRIDES="winhttp,version=n,b" %command%
    ```
 
 ### Таблица Cheat Engine (.CT)
