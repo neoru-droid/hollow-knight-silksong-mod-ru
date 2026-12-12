@@ -1,11 +1,11 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/hollow-knight-silksong/)
+[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.com/en/games/hollow-knight-silksong/)
 
 # Hollow Knight: Silksong - Weaver's Tablet Mod Menu v1.0.2 [EN / RU], Cheat Engine Table (.CT v1.1) & Act 1 Starter Save
 
 **Weaver's Tablet** (`v1.0.2`, compatible with BepInEx), bilingual **Cheat Engine Table (+18, v1.1)**, and a **Clean Act 1 Starter Save** verified on Steam build `27278562` (`v1.1.33339` Sea of Sorrow, Unity 6 Mono). Open the overlay with `F1`, `F2`, or gamepad `L3 + R3`, switch `EN / RU` on the fly, use `80%` Steam Deck scaling, and press `Alt+0` to roll back all active toggles. All packages and updates are open to everyone; support on [Boosty](https://boosty.to/cd_tixo) is voluntary.
 
-**[Video demo, screenshots & download on the Showcase](https://neoru-droid.github.io/en/games/hollow-knight-silksong/)**
+**[Video demo, screenshots & download on the Showcase](https://neoru-droid.com/en/games/hollow-knight-silksong/)**
 
 Mirror: [GitHub Releases](https://github.com/neoru-droid/hollow-knight-silksong-mod-ru/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/4be8359b-9fcb-4543-857b-d613a5b1bc82)
 
@@ -79,7 +79,7 @@ Open `HollowKnightSilksong_EN_v1.1.CT` in Cheat Engine `7.4+`, attach to `Hollow
 ## Links
 
 - [GitHub Releases](https://github.com/neoru-droid/hollow-knight-silksong-mod-ru/releases/latest)
-- [Game page with live demo video and screenshots](https://neoru-droid.github.io/en/games/hollow-knight-silksong/)
+- [Game page with live demo video and screenshots](https://neoru-droid.com/en/games/hollow-knight-silksong/)
 - [Boosty (voluntary support)](https://boosty.to/cd_tixo)
 
 Author: **neoru-droid**
@@ -93,7 +93,7 @@ Author: **neoru-droid**
 
 Сделал для **Hollow Knight: Silksong** окно **«Скрижаль Ткача»** (`v1.0.2`, совместимо с BepInEx), двуязычную таблицу **Cheat Engine (+18, v1.1)** и **чистое стартовое сохранение Акта 1** (проверено на свежем обновлении Sea of Sorrow, билд Steam `27278562`, `v1.1.33339`). Окно открывается по `F1`, `F2` или `L3 + R3` на геймпаде, язык переключается на лету (`RU / EN`), есть масштаб `80%` для Steam Deck и мгновенный откат `Alt+0`. Все файлы открыты сразу для всех, поддержка на [Boosty](https://boosty.to/cd_tixo) добровольная.
 
-**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.github.io/games/hollow-knight-silksong/)**
+**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.com/games/hollow-knight-silksong/)**
 
 Зеркало: [GitHub Releases](https://github.com/neoru-droid/hollow-knight-silksong-mod-ru/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/4be8359b-9fcb-4543-857b-d613a5b1bc82) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
@@ -154,6 +154,6 @@ Author: **neoru-droid**
 ## Ссылки
 
 - [GitHub Releases](https://github.com/neoru-droid/hollow-knight-silksong-mod-ru/releases/latest)
-- [Страница игры с демо-видео и скриншотами](https://neoru-droid.github.io/games/hollow-knight-silksong/)
+- [Страница игры с демо-видео и скриншотами](https://neoru-droid.com/games/hollow-knight-silksong/)
 - [Telegram @neoru_droid (обновления и фиксы под патчи)](https://t.me/neoru_droid)
 - [Boosty (добровольная поддержка)](https://boosty.to/cd_tixo)
