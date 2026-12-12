@@ -1,6 +1,6 @@
 # Hollow Knight: Silksong - Weaver's Tablet Mod Menu, .CT Table & Act 1 Starter Save [EN / RU]
 
-**Weaver's Tablet** (`v1.0.1`, compatible with BepInEx), bilingual **Cheat Engine Table (+18)**, and a **Clean Act 1 Rich Starter Save** for **Hollow Knight: Silksong** (`v1.0.30000`, Steam `buildid 22479045`).
+**Weaver's Tablet** (`v1.0.2`, compatible with BepInEx), bilingual **Cheat Engine Table (+18, v1.1)**, and a **Clean Act 1 Rich Starter Save** for **Hollow Knight: Silksong** (`v1.1.33339` Sea of Sorrow, Steam `buildid 27278562`).
 
 Русская версия: [README.md](README.md) · Game page: [neoru-droid.github.io/en/games/hollow-knight-silksong/](https://neoru-droid.github.io/en/games/hollow-knight-silksong/)
 
@@ -16,7 +16,7 @@
 - **Combat, Movement & Safety:** Full Invincibility (`Alt+1`), Prevent Death 1 HP (`Alt+2`), Infinite Silk (`Alt+3`), Quick Bind (`Alt+4`), Needle Damage multiplier, Run Speed, Infinite Air Jump, Zero-CD Dash, Frost Immunity, Super Lucky Dice, Steel Soul rescue, Rosaries & Shell Shards editor, 3 quick presets, 3-slot offline save backup, `80%` Steam Deck / `100%` / `125%` scaling, and instant `Alt+0` rollback.
 
 ### 2. Cheat Engine Table (+18) `[EN / RU]`
-Two standalone tables (`HollowKnightSilksong_EN_v1.0.CT` and `HollowKnightSilksong_RU_v1.0.CT`) for Cheat Engine 7.5+ with clean, reversible Mono scripts covering invincibility, prevent death, one-hit kill, infinite/quick silk, infinite tools, benchless equips, frost immunity, super lucky dice, infinite air jump/dash, run speed, zero dash cooldown, Rosaries, Shell Shards, masks, silk spool, needle/pouch upgrades, and full map & movement unlock.
+Two standalone tables (`HollowKnightSilksong_EN_v1.1.CT` and `HollowKnightSilksong_RU_v1.1.CT`) for Cheat Engine 7.4+ with clean, reversible Mono scripts covering invincibility, prevent death, one-hit kill, infinite/quick silk, infinite tools, benchless equips, frost immunity, super lucky dice, infinite air jump/dash, run speed, zero dash cooldown, Rosaries, Shell Shards, masks, silk spool, needle/pouch upgrades, and full map & movement unlock (including Sea of Sorrow Bay maps & Submersible).
 
 ### 3. Clean Act 1 Rich Starter Save
 Untouched Act 1 opening (Moss Grotto / Bone Bottom) with zero bosses defeated and all story quests intact, stocked with `50,000` Rosaries, `5,000` Shell Shards, `7` Health Masks, and a repaired expanded Silk Spool (`12` segments).
@@ -26,7 +26,7 @@ Untouched Act 1 opening (Moss Grotto / Bone Bottom) with zero bosses defeated an
 **Windows:**
 1. Close Hollow Knight: Silksong.
 2. If updating from `v1.0` without BepInEx, remove the old `winhttp.dll` (if you use BepInEx, keep its `winhttp.dll`).
-3. Extract `version.dll` and the `SilksongCodex` folder from `HollowKnightSilksong-WeaverTablet-v1.0.1.zip` next to `Hollow Knight Silksong.exe`.
+3. Extract `version.dll` and the `SilksongCodex` folder from `HollowKnightSilksong-WeaverTablet-v1.0.2.zip` next to `Hollow Knight Silksong.exe`.
 4. Launch the game and press `F1` or `F2` (`L3 + R3` on gamepad).
 
 **Steam Deck / Linux:**
