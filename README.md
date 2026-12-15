@@ -1,3 +1,9 @@
+<!-- neoru:ea-update:start -->
+> **Update v2.0** is in Early Access until Jan 15, 2027: [details and live demo](https://neoru-droid.com/en/games/hollow-knight-silksong/) (stable v1.0.2 below remains free).
+>
+> **Обновление v2.0** в раннем доступе до 15.01.2027: [подробности и видео-демо на сайте](https://neoru-droid.com/games/hollow-knight-silksong/) (стабильная v1.0.2 ниже доступна бесплатно).
+<!-- neoru:ea-update:end -->
+
 <!-- NEORU_EN_START -->
 [Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.com/en/games/hollow-knight-silksong/)
 
