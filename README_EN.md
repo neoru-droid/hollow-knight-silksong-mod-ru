@@ -2,7 +2,7 @@
 
 **Weaver's Tablet** (`v1.0.2`, compatible with BepInEx), bilingual **Cheat Engine Table (+18, v1.1)**, and a **Clean Act 1 Rich Starter Save** for **Hollow Knight: Silksong** (`v1.1.33339` Sea of Sorrow, Steam `buildid 27278562`).
 
-Русская версия: [README.md](README.md) · Game page: [neoru-droid.github.io/en/games/hollow-knight-silksong/](https://neoru-droid.github.io/en/games/hollow-knight-silksong/)
+Русская версия: [README.md](README.md) · Game page: [neoru-droid.com/en/games/hollow-knight-silksong/](https://neoru-droid.com/en/games/hollow-knight-silksong/)
 
 ![Hollow Knight: Silksong Mod Menu Cover](media/cover_wide_en.png)
 
